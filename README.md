@@ -1,2 +1,1 @@
-# delta-scripts
-Fanlo
+loadstring(game:HttpGet(...))()
